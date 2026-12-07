@@ -8,5 +8,5 @@ public class Periodo
 
 
     public bool SeSobrepoe(Periodo periodo)
-        => periodo.Entrada < Saida && periodo.Saida < Entrada;
+        => periodo.Entrada < Saida && periodo.Saida > Entrada;
 }
