@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/api/api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Indibnb.Domain.Tests/Indibnb.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
