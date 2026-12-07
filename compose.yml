@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:18   
+    environment:
+      POSTGRES_DB: indibnb
+      POSTGRES_USER: indi
+      POSTGRES_PASSWORD: indi_dev   # senha só de máquina local
+    ports:
+      - "127.0.0.1:5432:5432"          # só o seu PC acessa
+    volumes:
+
+      - pgdata18:/var/lib/postgresql  # dados sobrevivem ao desligar
+volumes:
+  pgdata18:
